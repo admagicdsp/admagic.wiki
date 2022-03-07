@@ -6,11 +6,7 @@
 
 ## 媒体接入
 
-对接流程
-
-实时协议
-
-部署要求
+[对接流程](https://github.com/admagicdsp/admagic/wiki/%E5%AF%B9%E6%8E%A5%E6%B5%81%E7%A8%8B)
 
 ## FAQ
 
