@@ -2,7 +2,7 @@
 
 ## 了解Ad-Magic
 
-平台简介
+[平台简介](https://github.com/admagicdsp/admagic/wiki/%E5%B9%B3%E5%8F%B0%E7%AE%80%E4%BB%8B)
 
 ## 媒体接入
 
